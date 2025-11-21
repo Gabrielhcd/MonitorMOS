@@ -1,0 +1,6 @@
+C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\Config\DetectOS\OSDetection.cpp;C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\x64\Debug\OSDetection.obj
+C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\Config\DetectOS\Windows\EventSink.cpp;C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\x64\Debug\EventSink.obj
+C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\Config\DetectOS\Windows\QuerySink.cpp;C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\x64\Debug\QuerySink.obj
+C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\Config\Processes\CheckIfProcessIsRunning.cpp;C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\x64\Debug\CheckIfProcessIsRunning.obj
+C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\GameMonitor.cpp;C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\x64\Debug\GameMonitor.obj
+C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\Recording\CreateTelemetryByPID.cpp;C:\Users\VanHoemhein\RiderProjects\GameMonitor\GameMonitor\x64\Debug\CreateTelemetryByPID.obj
